@@ -1,0 +1,26 @@
+LEX — START HERE (WINDOWS)
+==========================
+
+1) Extract ALL files in this ZIP directly into C:\LEX.
+   Keep your existing .venv and .env files. The ZIP does not contain a real .env or API key.
+
+2) Open C:\LEX and double-click install.bat once.
+   This installs the required packages into the existing .venv, or creates one if needed.
+
+3) Open C:\LEX\.env and make sure these lines exist:
+
+   GROQ_API_KEY=your_new_groq_key
+   GROQ_MODEL=openai/gpt-oss-120b
+   GROQ_VISION_MODEL=qwen/qwen3.8-27b
+   GROQ_STT_MODEL=whisper-large-v3-turbo
+   LEX_HOME_LOCATION=Kampala, Uganda
+
+   Replace the API-key example with your own active Groq key. Do not share the key.
+
+4) Double-click run_lex.bat to launch the LEX dashboard.
+
+5) The camera and microphone start OFF. Click START CAMERA or START LISTENING when you want to use them.
+
+If the current .env already has your working Groq key and model, keep it; do not overwrite it with .env.example.
+
+For help, open README.md.
